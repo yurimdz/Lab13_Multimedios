@@ -1,0 +1,6 @@
+Análisis de archivo: src/quijote.txt
+Fecha: 4/6/2026, 2:41:55 p. m.
+────────────────────────────────────────
+Líneas:     37453
+Palabras:   381217
+Caracteres: 2135404
